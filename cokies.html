@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Cookies — Radios Colombia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F3ED; --paper-2:#EFEAE0; --ink:#1E2A38; --ink-soft:#4A5A6A;
+    --brick:#B84A3D; --teal:#2F8F82; --line:#DAD3C5;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:var(--paper); color:var(--ink); font-family:'IBM Plex Sans', system-ui, sans-serif; line-height:1.65;}
+  h1,h2{font-family:'Fraunces', Georgia, serif; font-weight:600; color:var(--ink); letter-spacing:-0.01em;}
+  a{color:var(--brick);}
+
+  header.topbar{position:sticky; top:0; z-index:10; background:var(--paper-2); border-bottom:1px solid var(--line);}
+  .topbar-inner{max-width:900px; margin:0 auto; padding:16px 24px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;}
+  .brand{font-family:'Fraunces', serif; font-size:1.2rem; font-weight:600; color:var(--ink); text-decoration:none;}
+  nav.toplinks{display:flex; gap:2px; flex-wrap:wrap;}
+  nav.toplinks a{font-size:0.88rem; font-weight:500; text-decoration:none; color:var(--ink); padding:8px 10px; border-radius:6px; border-bottom:2px solid transparent;}
+  nav.toplinks a:hover{background:rgba(184,74,61,0.08);}
+  nav.toplinks a.active{color:var(--brick); border-bottom:2px solid var(--brick);}
+  .mobile-toggle{display:none; background:none; border:none; font-size:0.9rem; color:var(--ink); cursor:pointer; padding:6px 0;}
+
+  main{max-width:700px; margin:0 auto; padding:48px 24px 100px;}
+  main h1{font-size:2rem; margin:0 0 4px;}
+  .updated{font-size:0.85rem; color:var(--ink-soft); margin-bottom:32px;}
+  .lead{font-size:1rem; color:var(--ink-soft); margin:0 0 28px; max-width:66ch;}
+  .updated + .lead{margin-top:-18px;}
+  main h2{font-size:1.15rem; margin:32px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line);}
+  main h2:first-of-type{margin-top:8px;}
+  main p{margin:0 0 14px; max-width:66ch;}
+  main ul{margin:0 0 14px; padding-left:1.25em; max-width:66ch;}
+  main li{margin-bottom:6px;}
+  .contact-box{background:var(--paper-2); border:1px solid var(--line); border-radius:10px; padding:20px 24px; margin-top:16px;}
+  footer{max-width:700px; margin:0 auto; padding:24px 24px 60px; color:var(--ink-soft); font-size:0.82rem; border-top:1px solid var(--line);}
+
+  @media (max-width: 720px){
+    .mobile-toggle{display:block;}
+    nav.toplinks{display:none; width:100%; flex-direction:column;}
+    nav.toplinks.open{display:flex;}
+    .topbar-inner{flex-direction:column; align-items:flex-start;}
+  }
+</style>
+</head>
+<body data-page="cookies">
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">Radios Colombia</a>
+    <button class="mobile-toggle" onclick="document.getElementById('nav').classList.toggle('open')">Menú ▾</button>
+    <nav class="toplinks" id="nav">
+      <a data-target="privacidad" href="privacidad.html">Política de Privacidad</a>
+      <a data-target="terminos" href="terminos.html">Términos y Condiciones</a>
+      <a data-target="cookies" href="cookies.html">Cookies</a>
+      <a data-target="aviso-legal" href="aviso-legal.html">Aviso Legal</a>
+      <a data-target="acerca" href="acerca.html">Acerca de la App</a>
+      <a data-target="soporte" href="soporte.html">Soporte</a>
+      <a data-target="contacto" href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h1>Política de Cookies</h1>
+  <div class="updated">Última actualización: 26 de noviembre de 2026</div>
+  <p class="lead">Uso de almacenamiento local y cookies en radioscolombia.vercel.app.</p>
+
+  <h2>1. ¿Qué son las cookies y el almacenamiento local?</h2>
+  <p>Son pequeños registros que el navegador guarda en tu dispositivo para recordar preferencias y mejorar la estabilidad del servicio sin necesidad de crear una cuenta. La app móvil no usa cookies; guarda sus preferencias en el almacenamiento local del dispositivo.</p>
+
+  <h2>2. Qué guardamos en tu navegador</h2>
+  <ul>
+    <li><strong>Emisoras favoritas:</strong> lista de estaciones marcadas con corazón en tu dispositivo.</li>
+    <li><strong>Identificador de votación:</strong> un código anónimo para recordar tus calificaciones y evitar votos duplicados.</li>
+    <li><strong>Región preferida:</strong> tu departamento, si autorizaste la ubicación en el navegador.</li>
+    <li><strong>Publicidad de terceros:</strong> Google AdSense puede utilizar cookies para mostrar anuncios relevantes y prevenir fraude.</li>
+  </ul>
+
+  <h2>3. Cómo gestionarlas</h2>
+  <p>Puedes borrar o bloquear las cookies y el almacenamiento local en cualquier momento desde la configuración de privacidad de tu navegador.</p>
+</main>
+
+<footer>Radios Colombia · Producciones Neider — Todos los derechos reservados.</footer>
+
+<script>
+  const page = document.body.dataset.page;
+  document.querySelectorAll('nav.toplinks a').forEach(a=>{
+    if(a.dataset.target === page) a.classList.add('active');
+  });
+</script>
+</body>
+</html>
