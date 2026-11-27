@@ -20,8 +20,8 @@
   header.topbar{position:sticky; top:0; z-index:10; background:var(--paper-2); border-bottom:1px solid var(--line);}
   .topbar-inner{max-width:900px; margin:0 auto; padding:16px 24px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;}
   .brand{font-family:'Fraunces', serif; font-size:1.2rem; font-weight:600; color:var(--ink); text-decoration:none;}
-  nav.toplinks{display:flex; gap:4px; flex-wrap:wrap;}
-  nav.toplinks a{font-size:0.88rem; font-weight:500; text-decoration:none; color:var(--ink); padding:8px 12px; border-radius:6px; border-bottom:2px solid transparent;}
+  nav.toplinks{display:flex; gap:2px; flex-wrap:wrap;}
+  nav.toplinks a{font-size:0.88rem; font-weight:500; text-decoration:none; color:var(--ink); padding:8px 10px; border-radius:6px; border-bottom:2px solid transparent;}
   nav.toplinks a:hover{background:rgba(184,74,61,0.08);}
   nav.toplinks a.active{color:var(--brick); border-bottom:2px solid var(--brick);}
   .mobile-toggle{display:none; background:none; border:none; font-size:0.9rem; color:var(--ink); cursor:pointer; padding:6px 0;}
@@ -29,9 +29,14 @@
   main{max-width:700px; margin:0 auto; padding:48px 24px 100px;}
   main h1{font-size:2rem; margin:0 0 4px;}
   .updated{font-size:0.85rem; color:var(--ink-soft); margin-bottom:32px;}
+  .lead{font-size:1rem; color:var(--ink-soft); margin:0 0 28px; max-width:66ch;}
+  .updated + .lead{margin-top:-18px;}
   main h2{font-size:1.15rem; margin:32px 0 10px; padding-bottom:6px; border-bottom:1px solid var(--line);}
   main h2:first-of-type{margin-top:8px;}
   main p{margin:0 0 14px; max-width:66ch;}
+  main ul{margin:0 0 14px; padding-left:1.25em; max-width:66ch;}
+  main li{margin-bottom:6px;}
+  .contact-box{background:var(--paper-2); border:1px solid var(--line); border-radius:10px; padding:20px 24px; margin-top:16px;}
   footer{max-width:700px; margin:0 auto; padding:24px 24px 60px; color:var(--ink-soft); font-size:0.82rem; border-top:1px solid var(--line);}
 
   @media (max-width: 720px){
@@ -49,8 +54,9 @@
     <a class="brand" href="index.html">Radios Colombia</a>
     <button class="mobile-toggle" onclick="document.getElementById('nav').classList.toggle('open')">Menú ▾</button>
     <nav class="toplinks" id="nav">
-      <a data-target="privacidad" href="index.html">Política de Privacidad</a>
+      <a data-target="privacidad" href="privacidad.html">Política de Privacidad</a>
       <a data-target="terminos" href="terminos.html">Términos y Condiciones</a>
+      <a data-target="cookies" href="cookies.html">Cookies</a>
       <a data-target="aviso-legal" href="aviso-legal.html">Aviso Legal</a>
       <a data-target="acerca" href="acerca.html">Acerca de la App</a>
       <a data-target="soporte" href="soporte.html">Soporte</a>
@@ -61,16 +67,17 @@
 
 <main>
   <h1>Aviso Legal</h1>
-  <div class="updated">Última actualización: septiembre de 2026</div>
+  <div class="updated">Última actualización: 26 de noviembre de 2026</div>
+  <p class="lead">Información legal sobre titularidad y señales enlazadas en Radios Colombia.</p>
 
-  <h2>1. Propiedad y propósito</h2>
-  <p>Radios Colombia es una aplicación orientada a organizar y presentar emisoras radiales colombianas por departamentos, ciudades y categorías. Los nombres, marcas, logotipos y enlaces de emisoras pertenecen a sus respectivos propietarios.</p>
+  <h2>1. Titularidad de la plataforma</h2>
+  <p>El portal web radioscolombia.vercel.app y la aplicación móvil Radios Colombia son desarrollados y administrados por Producciones Neider. Correo oficial de contacto: <a href="mailto:radioscolombia1@gmail.com">radioscolombia1@gmail.com</a>.</p>
 
-  <h2>2. Contenido de terceros</h2>
-  <p>La aplicación puede mostrar enlaces, logotipos, streams o referencias a emisoras y sitios web externos. Cada emisora conserva los derechos sobre sus marcas, señales, contenidos y plataformas asociadas.</p>
+  <h2>2. Naturaleza del directorio</h2>
+  <p>Radios Colombia actúa exclusivamente como un directorio e índice de acceso abierto hacia transmisiones públicas de audio en streaming operadas por terceros. No almacenamos, retransmitimos ni modificamos los flujos de audio originales de las emisoras.</p>
 
-  <h2>3. Limitación de responsabilidad</h2>
-  <p>Radios Colombia actúa como una plataforma de acceso, organización y visualización. No se responsabiliza por interrupciones originadas en servicios externos. Tampoco se responsabiliza por cambios, suspensión o eliminación de transmisiones externas por parte de sus propietarios.</p>
+  <h2>3. Derechos de marca y solicitudes de retiro</h2>
+  <p>Cada emisora es propietaria de su logotipo, nombre comercial y programación. Si representas a una estación radial y deseas actualizar tus enlaces o solicitar la baja de tu ficha en la plataforma, escríbenos a <a href="mailto:radioscolombia1@gmail.com">radioscolombia1@gmail.com</a> y atenderemos tu solicitud.</p>
 </main>
 
 <footer>Radios Colombia · Producciones Neider — Todos los derechos reservados.</footer>
